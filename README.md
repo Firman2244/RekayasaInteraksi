@@ -2,8 +2,6 @@
 
 **Product Requirement Document (PRD)** · Proyek mata kuliah Rekayasa Interaksi (UX)
 
-> Repositori ini adalah versi **PRD only** (tanpa UX Skill dan AGENTS.md). Pembandingnya adalah repositori [Tugas-UX-Skill](https://github.com/Firman2244/Tugas-UX-Skill) (PRD + UX Skill); lihat `PERBANDINGAN-PRD-vs-UX-SKILL.md` di sana.
-
 | | |
 | --- | --- |
 | **Nama Produk** | Fitur Top-up E-Wallet pada Aplikasi Mobile Banking |
@@ -24,8 +22,6 @@
 | `prototype/index.html` | Purwarupa interaktif 8 layar (satu file HTML, tanpa dependensi) |
 | `wireframe-8-layar/` | Wireframe mid-fidelity 8 layar (`screen-1.png` sampai `screen-8.png`) |
 | `user-flow-topup.png`, `wireframe-topup.png` | Diagram alur pengguna dan wireframe awal 3 layar |
-| `202310370311355_..._PRD_TopUp_EWallet.docx` | PRD versi 0.1 dalam format Word (sumber README ini) |
-| `202310370311355_..._Worksheet12_WireframePrototype.docx` | Worksheet 12: Wireframe and Prototype |
 | `.github/workflows/deploy.yml` | Deployment otomatis folder `prototype/` ke GitHub Pages |
 
 ## Demo dan Source Code
