@@ -23,12 +23,12 @@
 | `wireframe-8-layar/` | Wireframe mid-fidelity 8 layar (`screen-1.png` sampai `screen-8.png`) |
 | `user-flow-topup.png`, `wireframe-topup.png` | Diagram alur pengguna dan wireframe awal 3 layar |
 | `.github/workflows/deploy.yml` | Deployment otomatis folder `prototype/` ke GitHub Pages |
-| `laravel/` | Versi Laravel 13 + MySQL dari purwarupa (PHP, migration, seeder, controller, view Blade). Cara menjalankan ada di `laravel/README.md` |
+| `Code Project Laravel/PRDonly/` | Versi Laravel 13 + MySQL dari purwarupa (PHP, migration, seeder, controller, view Blade). Cara menjalankan ada di `Code Project Laravel/PRDonly/README.md` |
 
 ## Demo dan Source Code
 - Website (GitHub Pages): https://firman2244.github.io/RekayasaInteraksi/ (aktif setelah Pages diatur ke "GitHub Actions": Settings, Pages, Source).
 - Source code purwarupa: [`prototype/index.html`](prototype/index.html).
-- Versi Laravel + database MySQL: folder [`laravel/`](laravel/). Dijalankan lokal dengan Laragon (`composer install`, `php artisan migrate --seed`); langkah lengkap di [`laravel/README.md`](laravel/README.md). GitHub Pages hanya menampilkan versi HTML karena tidak dapat menjalankan PHP.
+- Versi Laravel + database MySQL: folder [`Code Project Laravel/PRDonly/`](Code%20Project%20Laravel/PRDonly/). Dijalankan lokal dengan Laragon (`composer install`, `php artisan migrate --seed`); langkah lengkap di [`Code Project Laravel/PRDonly/README.md`](Code%20Project%20Laravel/PRDonly/README.md). GitHub Pages hanya menampilkan versi HTML karena tidak dapat menjalankan PHP.
 - Jalankan lokal: buka `prototype/index.html` di browser (klik dua kali), atau gunakan ekstensi Live Server di VS Code.
 - Alur utama: Beranda, Pilih E-Wallet, Input Nominal, Peringatan Nominal, Konfirmasi, PIN, Top-up Gagal, Coba Lagi, Berhasil.
 - Cara mencoba: ketik `1215000` di kolom nominal lalu tekan Lanjut untuk melihat peringatan sebelum PIN. Tekan "Gunakan maksimal" lalu lanjut sampai PIN; dengan kotak centang simulasi aktif (default), top-up gagal satu kali bila nominal di atas Rp1.150.000, lalu "Coba lagi dengan nominal maksimal" menuju layar berhasil.

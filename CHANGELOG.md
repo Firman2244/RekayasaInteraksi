@@ -9,7 +9,7 @@ Format: [versi] - tanggal, lalu daftar Added / Changed / Fixed.
 
 ## [0.3.0] - 2026-12-18
 ### Added
-- Versi Laravel 13 dengan database MySQL di folder `laravel/`: tabel `rekening`, `e_wallets`, dan `transaksi_topup`, beserta seeder data simulasi.
+- Versi Laravel 13 dengan database MySQL di folder `Code Project Laravel/PRDonly/`: tabel `rekening`, `e_wallets`, dan `transaksi_topup`, beserta seeder data simulasi.
 - Top-up diproses di server (`POST /topup`): validasi nominal diulang terhadap saldo yang bisa digunakan, dan setiap transaksi (berhasil atau gagal) disimpan.
 - Riwayat transaksi dalam JSON (`GET /transaksi`).
 ### Changed
