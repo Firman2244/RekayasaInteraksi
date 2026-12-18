@@ -7,6 +7,16 @@ Format: [versi] - tanggal, lalu daftar Added / Changed / Fixed.
 - Rencana V0.3 (28 Nov 2026): Fitur 5 (jalur BCA Virtual Account dan komponen informasi bersama), layar Mutasi dan Pusat Bantuan, serta uji kebergunaan singkat.
 - Rencana V1.0 (30 Nov 2026): perbaikan dari uji dan versi final.
 
+## [0.3.0] - 2026-12-18
+### Added
+- Versi Laravel 13 dengan database MySQL di folder `laravel/`: tabel `rekening`, `e_wallets`, dan `transaksi_topup`, beserta seeder data simulasi.
+- Top-up diproses di server (`POST /topup`): validasi nominal diulang terhadap saldo yang bisa digunakan, dan setiap transaksi (berhasil atau gagal) disimpan.
+- Riwayat transaksi dalam JSON (`GET /transaksi`).
+### Changed
+- Tampilan purwarupa dipindahkan ke view Blade; saldo, saldo minimal, biaya admin, dan daftar e-wallet diambil dari database. Nomor referensi kini dibuat server.
+### Catatan
+- Alur dan tampilan sama dengan `prototype/index.html`; versi HTML tetap dipakai untuk GitHub Pages.
+
 ## [0.2.0] - 2026-11-23
 ### Added
 - Purwarupa interaktif berbasis HTML di `prototype/index.html` (satu file, tanpa dependensi, data simulasi) dengan 8 layar: Beranda, Pilih E-Wallet, Input Nominal, Peringatan Nominal, Konfirmasi, PIN, Top-up Gagal, Top-up Berhasil.
